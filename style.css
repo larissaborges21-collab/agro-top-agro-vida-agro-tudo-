@@ -1,0 +1,19 @@
+body {
+  font-family: "Playfair Display", serif;
+  background: #d5caa8;
+  color: var(--branco);
+  line-height: 1.5;
+}
+ image {
+    size: 10px;
+ }
+
+ footer{
+    background-color: #0fe6bb; 
+    color: #ffffff; 
+    text-align: center; 
+    padding: 20px; 
+    font-family: sans-serif; 
+    font-size: 14px;
+ }
+    
